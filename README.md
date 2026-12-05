@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D21034,50:FCD116,100:006B3F&height=220&section=header&text=JOHN%20OKYERE&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Cloud%20%26%20CyberOps%20%7C%20Blockchain%20Developer&descAlignY=58&descSize=18" alt="John Okyere" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:006B3F&height=170&section=header&text=John%20Okyere&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Cloud%20%26%20CyberOps%20%C2%B7%20Blockchain%20Developer&descAlignY=66&descSize=18&descColor=c9d1d9" alt="John Okyere, Software Engineer, Cloud and CyberOps, Blockchain Developer" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FCD116&center=true&vCenter=true&width=700&lines=Smart+contracts+on+Ethereum%2C+Sui+and+Solana;Cloud+%26+OT%2FIIoT+security+engineering;SRE+platforms%2C+hospital+and+education+systems;Community+builder+from+Accra%2C+Ghana)](https://johnokyere.xyz)
+**Accra, Ghana 🇬🇭** · Full-stack platforms, smart contracts and security engineering
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-D21034?style=for-the-badge&logo=cloudflare&logoColor=white)](https://johnokyere.xyz)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-006B3F?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/johnokyere)
@@ -20,17 +20,14 @@
 
 ## About
 
-```typescript
-const john: Developer = {
-  alias:      "mhiskall282",
-  location:   "Accra, Ghana 🇬🇭",
-  role:       "Software Engineer | Cloud & CyberOps | Blockchain Developer | Community Builder",
-  building:   ["SRE & operations platforms", "Healthcare and education systems", "Sui / Ethereum / Solana dApps"],
-  securing:   ["Smart contracts", "OT / IIoT networks", "Cloud workloads"],
-  learning:   ["Zero-knowledge proofs (Noir, zklings)", "AI engineering (Dev3Pack cohort)", "Kubernetes and AWS"],
-  status:     "OPEN_TO_COLLABORATE",
-};
-```
+| | |
+| --- | --- |
+| **Focus** | Full-stack platforms and on-chain products, built with security in mind |
+| **Recent work** | Opsora, an SRE operations platform with a Flutter companion app. MediQueue, a hospital queue and triage platform. A hotel management system. Transcript verification on Sui. |
+| **Security** | Intrusion detection for OT/IIoT networks in mining (UNESCO project), plus ongoing study of ICS labs, web hacking and smart contract exploits |
+| **Chains** | Ethereum, Sui, Solana, Stacks, Hedera, VeChain |
+| **Studying** | Zero-knowledge proofs, AI engineering through the Dev3Pack cohort, and AWS certification material |
+| **Based in** | Accra, Ghana, working with remote and community teams |
 
 I build full-stack products and on-chain systems, and I care about the security side of both. Most of my public work falls into three groups: **operations and domain platforms** (SRE, hospital, hotel, learning management), **blockchain products** shipped at hackathons across several chains, and **security research** for industrial and cloud environments.
 
@@ -148,12 +145,13 @@ Taken from the repositories above, not a wish list.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=mhiskall282&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=FCD116&icon_color=D21034&text_color=c9d1d9" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhiskall282&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=FCD116&text_color=c9d1d9" alt="Top languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mhiskall282&theme=github_dark" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mhiskall282&theme=github_dark" alt="Repositories per language" />
 
-<img src="https://streak-stats.demolab.com/?user=mhiskall282&hide_border=true&background=0d1117&stroke=D21034&ring=FCD116&fire=006B3F&currStreakLabel=FCD116&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" alt="Streak" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mhiskall282&theme=github_dark" alt="Most used languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mhiskall282&theme=github_dark&utcOffset=0" alt="Productive time" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mhiskall282&bg_color=0d1117&color=FCD116&line=006B3F&point=D21034&area=true&hide_border=true" alt="Contribution activity graph" />
+<img src="https://streak-stats.demolab.com/?user=mhiskall282&hide_border=true&background=0d1117&stroke=30363d&ring=006B3F&fire=D21034&currStreakLabel=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
 
 </div>
 
