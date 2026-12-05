@@ -20,16 +20,23 @@
 
 ## About
 
-| | |
-| --- | --- |
-| **Focus** | Full-stack platforms and on-chain products, built with security in mind |
-| **Recent work** | Opsora, an SRE operations platform with a Flutter companion app. MediQueue, a hospital queue and triage platform. A hotel management system. Transcript verification on Sui. |
-| **Security** | Intrusion detection for OT/IIoT networks in mining (UNESCO project), plus ongoing study of ICS labs, web hacking and smart contract exploits |
-| **Chains** | Ethereum, Sui, Solana, Stacks, Hedera, VeChain |
-| **Studying** | Zero-knowledge proofs, AI engineering through the Dev3Pack cohort, and AWS certification material |
-| **Based in** | Accra, Ghana, working with remote and community teams |
-
 I build full-stack products and on-chain systems, and I care about the security side of both. Most of my public work falls into three groups: **operations and domain platforms** (SRE, hospital, hotel, learning management), **blockchain products** shipped at hackathons across several chains, and **security research** for industrial and cloud environments.
+
+---
+
+## GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mhiskall282&theme=github_dark" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mhiskall282&theme=github_dark" alt="Repositories per language" />
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mhiskall282&theme=github_dark" alt="Most used languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mhiskall282&theme=github_dark&utcOffset=0" alt="Productive time" />
+
+<img src="https://streak-stats.demolab.com/?user=mhiskall282&hide_border=true&background=0d1117&stroke=30363d&ring=006B3F&fire=D21034&currStreakLabel=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
+
+</div>
 
 ---
 
@@ -141,21 +148,6 @@ Taken from the repositories above, not a wish list.
 
 ---
 
-## GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mhiskall282&theme=github_dark" alt="GitHub stats" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mhiskall282&theme=github_dark" alt="Repositories per language" />
-
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mhiskall282&theme=github_dark" alt="Most used languages" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mhiskall282&theme=github_dark&utcOffset=0" alt="Productive time" />
-
-<img src="https://streak-stats.demolab.com/?user=mhiskall282&hide_border=true&background=0d1117&stroke=30363d&ring=006B3F&fire=D21034&currStreakLabel=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
-
-</div>
-
----
 
 ## Let's build together
 
