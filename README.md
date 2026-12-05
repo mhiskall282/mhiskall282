@@ -2,8 +2,6 @@
 
 <img width="100%" src="assets/header.svg" alt="John Okyere, Software Engineer, Cloud and CyberOps, Blockchain Developer" />
 
-**Accra, Ghana 🇬🇭** · Full-stack platforms, smart contracts and security engineering
-
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-D21034?style=for-the-badge&logo=cloudflare&logoColor=white)](https://johnokyere.xyz)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-006B3F?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/johnokyere)
 [![Email](https://img.shields.io/badge/EMAIL-FCD116?style=for-the-badge&logo=gmail&logoColor=black)](mailto:0xmhiskall@gmail.com)
