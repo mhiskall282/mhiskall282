@@ -2,13 +2,13 @@
 
 <img width="100%" src="assets/header.svg" alt="John Okyere, Software Engineer, Cloud and CyberOps, Blockchain Developer" />
 
+---
+
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-D21034?style=for-the-badge&logo=cloudflare&logoColor=white)](https://johnokyere.xyz)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-006B3F?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/johnokyere)
 [![Email](https://img.shields.io/badge/EMAIL-FCD116?style=for-the-badge&logo=gmail&logoColor=black)](mailto:0xmhiskall@gmail.com)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/0xmhiskall)
 [![Linktree](https://img.shields.io/badge/LINKTREE-39E09B?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/mhiskall)
-
----
 
 ![Profile views](https://komarev.com/ghpvc/?username=mhiskall282&style=flat-square&color=D21034&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/mhiskall282?style=flat-square&color=006B3F&label=FOLLOWERS)
