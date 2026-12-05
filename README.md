@@ -8,6 +8,8 @@
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/0xmhiskall)
 [![Linktree](https://img.shields.io/badge/LINKTREE-39E09B?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/mhiskall)
 
+---
+
 ![Profile views](https://komarev.com/ghpvc/?username=mhiskall282&style=flat-square&color=D21034&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/mhiskall282?style=flat-square&color=006B3F&label=FOLLOWERS)
 ![Public repos](https://img.shields.io/badge/PUBLIC%20REPOS-150%2B-FCD116?style=flat-square&labelColor=000000)
