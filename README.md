@@ -1,225 +1,179 @@
 <div align="center">
 
-<!-- Cyberpunk style waving capsule header banner with twinkling animation -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D21034,50:FCD116,100:006B3F&height=220&section=header&text=JOHN%20%E2%9A%A1%20OKYERE&fontSize=65&fontColor=ffffff&fontAlignY=36&desc=SYSTEMS%20%E2%80%A2%20BLOCKCHAIN%20%E2%80%A2%20CYBERSECURITY&descAlignY=58&descSize=16&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D21034,50:FCD116,100:006B3F&height=220&section=header&text=JOHN%20OKYERE&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Cloud%20%26%20CyberOps%20%7C%20Blockchain%20Developer&descAlignY=58&descSize=18" alt="John Okyere" />
 
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FCD116&center=true&vCenter=true&width=700&lines=Smart+contracts+on+Ethereum%2C+Sui+and+Solana;Cloud+%26+OT%2FIIoT+security+engineering;SRE+platforms%2C+hospital+and+education+systems;Community+builder+from+Accra%2C+Ghana)](https://johnokyere.xyz)
 
-<!-- Custom Cyberpunk Animated SVG status bar ( Ghana Flag Neon Colors - Inline SMIL Animations ) -->
-<svg width="100%" height="80" viewBox="0 0 800 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Grid pattern backplate -->
-  <path d="M 0,40 L 800,40 M 150,0 L 150,80 M 650,0 L 650,80" stroke="#1c1c24" stroke-width="1" stroke-dasharray="6,6"/>
-  
-  <!-- Cyber borders in red, gold, green -->
-  <path d="M 10,15 L 140,15 L 150,25 L 650,25 L 660,15 L 790,15" stroke="#D21034" stroke-width="2" fill="none"/>
-  <path d="M 10,65 L 140,65 L 150,55 L 650,55 L 660,65 L 790,65" stroke="#006B3F" stroke-width="2" fill="none"/>
-  
-  <path d="M 5,25 L 5,5 L 25,5" stroke="#FCD116" stroke-width="3" fill="none"/>
-  <path d="M 795,25 L 795,5 L 775,5" stroke="#FCD116" stroke-width="3" fill="none"/>
-  <path d="M 5,55 L 5,75 L 25,75" stroke="#FCD116" stroke-width="3" fill="none"/>
-  <path d="M 795,55 L 795,75 L 775,75" stroke="#FCD116" stroke-width="3" fill="none"/>
-  
-  <!-- Glowing blinking state modules using SMIL animations -->
-  <circle cx="180" cy="40" r="4.5" fill="#006B3F">
-    <animate attributeName="opacity" values="1;0.1;1" dur="1.5s" repeatCount="indefinite" />
-  </circle>
-  <text x="195" y="45" fill="#ffffff" font-family="Courier New, monospace" font-weight="bold" font-size="13" letter-spacing="1">GHANA_NODE: ONLINE</text>
-  
-  <circle cx="500" cy="40" r="4.5" fill="#D21034">
-    <animate attributeName="opacity" values="1;0.1;1" dur="1.5s" repeatCount="indefinite" />
-  </circle>
-  <text x="515" y="45" fill="#ffffff" font-family="Courier New, monospace" font-weight="bold" font-size="13" letter-spacing="1">SECURE: ACCRA_01</text>
-</svg>
-
-<br/>
-
-<!-- Typewriter animation terminal prompt in Ghana Gold -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FCD116&center=true&vCenter=true&width=600&lines=%3E_Building_Decentralized_Solutions;%3E_Cloud_Architect_%7C_AWS_%26_GCP;%3E_Cybersecurity_%26_Solidity_Auditor;%3E_Empowering_Africa%27s_Tech_Future)](https://git.io/typing-svg)
-
-<br/>
-
-<!-- Ghana Flag colored Shields.io buttons -->
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-D21034?style=for-the-badge&logo=cloudflare&logoColor=white)](https://johnokyere.xyz)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-006B3F?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/johnokyere)
 [![Email](https://img.shields.io/badge/EMAIL-FCD116?style=for-the-badge&logo=gmail&logoColor=black)](mailto:0xmhiskall@gmail.com)
-[![Twitter](https://img.shields.io/badge/TWITTER-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/0xmhiskall)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/0xmhiskall)
+[![Linktree](https://img.shields.io/badge/LINKTREE-39E09B?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/mhiskall)
 
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=mhiskall282&style=for-the-badge&color=D21034&label=DECRYPT_REQUESTS)
-![GitHub followers](https://img.shields.io/github/followers/mhiskall282?style=for-the-badge&color=006B3F&labelColor=000000&label=CONNECTED_PEERS)
+![Profile views](https://komarev.com/ghpvc/?username=mhiskall282&style=flat-square&color=D21034&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/mhiskall282?style=flat-square&color=006B3F&label=FOLLOWERS)
+![Public repos](https://img.shields.io/badge/PUBLIC%20REPOS-150%2B-FCD116?style=flat-square&labelColor=000000)
 
 </div>
 
 ---
 
-## 👨‍💻 System Profile
+## About
 
 ```typescript
-const systemConfig: DeveloperNode = {
+const john: Developer = {
   alias:      "mhiskall282",
-  realName:   "𝐉𝐎𝐇𝐍 𝐎𝐊𝐘𝐄𝐑𝐄",
-  nodeCoord:  "Accra, Ghana 🇬🇭",
-  role:       "Systems & Smart Contract Auditor",
-  specialties: ["Ethereum Protocol & Solidity", "AWS & GCP Cloud Architecture", "Threat Modeling"],
-  exploring:  ["ZK-SNARK proofs", "AI-based Threat Intel", "IPFS decentralization"],
-  status:     "ACTIVE_FOR_HIRE"
+  location:   "Accra, Ghana 🇬🇭",
+  role:       "Software Engineer | Cloud & CyberOps | Blockchain Developer | Community Builder",
+  building:   ["SRE & operations platforms", "Healthcare and education systems", "Sui / Ethereum / Solana dApps"],
+  securing:   ["Smart contracts", "OT / IIoT networks", "Cloud workloads"],
+  learning:   ["Zero-knowledge proofs (Noir, zklings)", "AI engineering (Dev3Pack cohort)", "Kubernetes and AWS"],
+  status:     "OPEN_TO_COLLABORATE",
 };
 ```
 
-I am a software security engineer specialized in designing decentralized architectures and carrying out smart contract audits. By combining modern cloud structures on AWS and Google Cloud with cryptography, I build software that bridges the gap between secure theory and functional deployment. I am also an active open-source contributor and mentor dedicated to bootstrapping development pipelines across West Africa.
+I build full-stack products and on-chain systems, and I care about the security side of both. Most of my public work falls into three groups: **operations and domain platforms** (SRE, hospital, hotel, learning management), **blockchain products** shipped at hackathons across several chains, and **security research** for industrial and cloud environments.
 
 ---
 
-## 💾 ASCII Name Visualizer
+## Featured projects
 
-```text
-        ██╗  ██████╗  ██╗  ██╗ ███╗   ██╗      ██████╗  ██╗  ██╗ ██╗   ██╗ ███████╗ ██████╗  ███████╗
-        ██║ ██╔═══██╗ ██║  ██║ ████╗  ██║     ██╔═══██╗ ██║ ██╔╝ ╚██╗ ██╔╝ ██╔════╝ ██╔══██╗ ██╔════╝
-        ██║ ██║   ██║ ███████║ ██╔██╗ ██║     ██║   ██║ █████╔╝   ╚████╔╝  █████╗   ██████╔╝ █████╗  
-  ██    ██║ ██║   ██║ ██╔══██║ ██║╚██╗██║     ██║   ██║ ██╔═██╗    ╚██╔╝   ██╔══╝   ██╔══██╗ ██╔══╝  
-  ╚██████╔╝ ╚██████╔╝ ██║  ██║ ██║ ╚████║     ╚██████╔╝ ██║  ██╗    ██║    ███████╗ ██║  ██║ ███████╗
-   ╚═════╝   ╚═════╝  ╚═╝  ╚═╝ ╚═╝  ╚═══╝      ╚═════╝  ╚═╝  ╚═╝    ╚═╝    ╚══════╝ ╚═╝  ╚═╝ ╚══════╝
-```
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[novice-dev-with-ai](https://github.com/mhiskall282/novice-dev-with-ai)** ⭐ 31 · [live](https://novice-dev-with-ai.vercel.app) | A learning map and developer dashboard for building with an AI-integrated environment as a novice. My most-starred repo. | React · Vite · TypeScript |
+| **[opsora-sre](https://github.com/mhiskall282/opsora-sre)** · [live](https://npontu-tracker.johnokyere.xyz/) | Production SRE operations platform with a Flutter companion app: 24/7 shift handovers, checklists, war rooms, telemetry and audit compliance. | Laravel 11 · Livewire 3 · Flutter |
+| **[opsora-saas](https://github.com/mhiskall282/opsora-saas)** · [live](https://opsora-sre.onrender.com) | The multi-tenant version: workspace isolation, enterprise control plane and a SIEM audit ledger. | Laravel · Flutter |
+| **[MediQueue](https://github.com/mhiskall282/MediQueue)** ⭐ 1 · [live](https://medi-queue-pmdd.vercel.app) | Smart hospital queue and clinical operations platform covering emergency triage, ward beds and lab referral loops. | Laravel · Blade |
+| **[Securing the Digital Mine](https://github.com/mhiskall282/Securing-the-Digital-Mine-UNESCO-Project)** ⭐ 1 | Lightweight, edge-deployable intrusion detection system for OT/IIoT networks in remote mining operations (UNESCO project). | Python |
+| **[orbital-protocol-sui](https://github.com/mhiskall282/orbital-protocol-sui)** ⭐ 1 · [live](https://orbital-protocol-ui.vercel.app) | A protocol on the Sui blockchain with a web front end. | Move · TypeScript |
+| **[SuiTranscript](https://github.com/mhiskall282/SuiTranscript)** · **[VeriFile](https://github.com/mhiskall282/VeriFile)** · [live](https://verifile-nu.vercel.app) | Decentralised transcript and document verification, built with Move, Nautilus and Seal on Sui. | Move · TypeScript |
+| **[Hotel-Management-System](https://github.com/mhiskall282/Hotel-Management-System)** · [live](https://hms-hotel-management-system.onrender.com/) | Multi-role hotel management with permissions per role. | Laravel 11 · Alpine.js · Tailwind |
+| **[EduLearn-LMS](https://github.com/mhiskall282/EduLearn-LMS)** | Learning management system with ASP.NET Core 8 MVC and MySQL. | C# 12 · EF Core 8 |
+| **[hospital-it-reporting-system](https://github.com/mhiskall282/hospital-it-reporting-system)** ⭐ 1 · [live](https://hospital-reporting-system.vercel.app) | IT issue reporting for hospital staff. | TypeScript |
 
----
+### Hackathons and challenges
 
-## 🚀 Active Project Nodes
-
-<table border="0" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <div style="border: 1px solid #D21034; border-radius: 4px; padding: 15px; background: #07070a;">
-        <h3 style="color: #D21034; font-family: monospace; margin-top: 0; font-size: 14px;">⚡ [NODE_01: NOVICE_DEV_WITH_AI]</h3>
-        <p style="color: #c9d1d9; font-size: 12px; font-family: monospace; min-height: 50px;">High-performance developer dashboard and curriculum map featuring live interactive code renders, transition-buffered tabs, and custom prompt builders.</p>
-        <span style="color: #FCD116; font-size: 11px; font-family: monospace; font-weight: bold;">STATUS: COMPLETED | STACK: React 19 • Vite • TS</span>
-        <br/><br/>
-        <a href="https://github.com/mhiskall282/novice-dev-with-ai" style="color: #006B3F; font-family: monospace; text-decoration: none; font-weight: bold;">[SECURE_ACCESS_POINT_>]</a>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <div style="border: 1px solid #FCD116; border-radius: 4px; padding: 15px; background: #07070a;">
-        <h3 style="color: #FCD116; font-family: monospace; margin-top: 0; font-size: 14px;">⚡ [NODE_02: SAAS_BILLING_PLATFORM]</h3>
-        <p style="color: #c9d1d9; font-size: 12px; font-family: monospace; min-height: 50px;">Cloud-native subscription and transactional billing system engineered to process scalable user payments, integrations, and invoices.</p>
-        <span style="color: #006B3F; font-size: 11px; font-family: monospace; font-weight: bold;">STATUS: PRODUCTION | STACK: Node.js • Express • Stripe</span>
-        <br/><br/>
-        <a href="https://github.com/mhiskall282/saas-billing-platform" style="color: #D21034; font-family: monospace; text-decoration: none; font-weight: bold;">[SECURE_ACCESS_POINT_>]</a>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <div style="border: 1px solid #006B3F; border-radius: 4px; padding: 15px; background: #07070a; margin-top: 15px;">
-        <h3 style="color: #006B3F; font-family: monospace; margin-top: 0; font-size: 14px;">⚡ [NODE_03: GOOGLE_HACKATHON]</h3>
-        <p style="color: #c9d1d9; font-size: 12px; font-family: monospace; min-height: 50px;">AI integrations built during the Google Hackathon, connecting Gemini API endpoints to automated infrastructure operations.</p>
-        <span style="color: #D21034; font-size: 11px; font-family: monospace; font-weight: bold;">STATUS: ARCHIVED | STACK: Python • Gemini API • GCP</span>
-        <br/><br/>
-        <a href="https://github.com/mhiskall282/google-hackathon" style="color: #FCD116; font-family: monospace; text-decoration: none; font-weight: bold;">[SECURE_ACCESS_POINT_>]</a>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <div style="border: 1px solid #8b949e; border-radius: 4px; padding: 15px; background: #07070a; margin-top: 15px;">
-        <h3 style="color: #c9d1d9; font-family: monospace; margin-top: 0; font-size: 14px;">⚡ [NODE_04: PORTFOLIO_CORE]</h3>
-        <p style="color: #c9d1d9; font-size: 12px; font-family: monospace; min-height: 50px;">Official visual portfolio mapping cloud integrations, technical blog posts, interactive terminal components, and smart contract links.</p>
-        <span style="color: #006B3F; font-size: 11px; font-family: monospace; font-weight: bold;">STATUS: ONLINE | STACK: HTML5 • CSS3 • Cloudflare</span>
-        <br/><br/>
-        <a href="https://github.com/mhiskall282/johnokyere.xyz" style="color: #D21034; font-family: monospace; text-decoration: none; font-weight: bold;">[SECURE_ACCESS_POINT_>]</a>
-      </div>
-    </td>
-  </tr>
-</table>
+| Project | Chain or platform |
+| --- | --- |
+| [Real-Time Tactical Disaster Telemetry Hub](https://github.com/mhiskall282/Real-Time-Tactical-Disaster-Telemetry-Hub) ([live](https://google-hackathon-eta.vercel.app)) | Google hackathon |
+| [EcoFusion](https://github.com/mhiskall282/ecofusion-hackathon) ([live](https://ecofusion-hedera.netlify.app)) · [CleanUp](https://github.com/mhiskall282/cleanup-hedera-hackathon) ([live](https://thecleanup.netlify.app)) | Hedera |
+| [VeFarmers](https://github.com/mhiskall282/vefarmers) ([live](https://vefarmers.netlify.app)) | VeChain, UN SDG 2 |
+| [sui-copilot](https://github.com/mhiskall282/sui-copilot) ([live](https://sui-copilot.vercel.app)) | Sui |
+| [sol-prediction-market](https://github.com/mhiskall282/sol-prediction-market) | Solana (Rust) |
+| [ETH-Belgrade-Hackathon](https://github.com/mhiskall282/ETH-Belgrade-Hackathon) · [The-Ghost-Operator](https://github.com/mhiskall282/The-Ghost-Operator) ([live](https://the-ghost-operator.vercel.app)) | Ethereum |
+| [Stacks weekly challenges](https://github.com/mhiskall282/Stacks-Weekly-Challenge-2) | Stacks (Clarity), Talent Protocol |
 
 ---
 
-## 🧰 Tech Inventory
+## What I follow
+
+My starred repos show where my attention goes:
+
+| Area | Starred and studied |
+| --- | --- |
+| **Smart contract security and ZK** | [Smart-Contract-Hacking](https://github.com/geekshiv/Smart-Contract-Hacking), [Academic_Smart_Contract_Papers](https://github.com/hzysvilla/Academic_Smart_Contract_Papers), [zklings](https://github.com/rutefig/zklings), [devcon8-top-hacks](https://github.com/nlordell/devcon8-top-hacks) |
+| **ICS / OT and web security** | [GRFICSv3](https://github.com/Fortiphyd/GRFICSv3), [Learn-Web-Hacking](https://github.com/LyleMi/Learn-Web-Hacking), Cyber Security Base course projects |
+| **Hackathon builds** | ETHGlobal winners such as [degenOS](https://github.com/Suryansh-23/degenOS) and [Kai-Sign](https://github.com/Vincent-Tiono/Kai-Sign), Sui projects, [celo-monorepo](https://github.com/celo-org/celo-monorepo) |
+| **AI engineering** | [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills), [AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs), [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) |
+| **Cloud and data** | [data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp), AWS Cloud Practitioner and Developer exam prep |
+| **Self-hosted email** | [Mailu](https://github.com/Mailu/Mailu), [mailinabox](https://github.com/mail-in-a-box/mailinabox), [postfixadmin](https://github.com/postfixadmin/postfixadmin) |
+
+---
+
+## Tech inventory
+
+Taken from the repositories above, not a wish list.
 
 <div align="center">
 
-**Core Coding Languages**
-<br/>
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+**Languages**
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![Move](https://img.shields.io/badge/Move-4DA2FF?style=for-the-badge&logo=sui&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-**Web3 & Encryption Engine**
-<br/>
+**Web and mobile**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Livewire](https://img.shields.io/badge/Livewire-FB70A9?style=for-the-badge&logo=livewire&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Blockchain**
+
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black)
-![Ethers.js](https://img.shields.io/badge/Ethers.js-293147?style=for-the-badge&logo=ethers&logoColor=white)
-![Chainlink](https://img.shields.io/badge/Chainlink-375BD2?style=for-the-badge&logo=chainlink&logoColor=white)
-![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
+![Sui](https://img.shields.io/badge/Sui-4DA2FF?style=for-the-badge&logo=sui&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
+![Stacks](https://img.shields.io/badge/Stacks-5546FF?style=for-the-badge&logo=stacks&logoColor=white)
+![Hedera](https://img.shields.io/badge/Hedera-000000?style=for-the-badge&logo=hedera&logoColor=white)
+![Base](https://img.shields.io/badge/Base-0052FF?style=for-the-badge&logo=coinbase&logoColor=white)
+![Foundry](https://img.shields.io/badge/Foundry-1C1C1C?style=for-the-badge&logoColor=white)
 
-**Cloud Core & Virtualization**
-<br/>
+**Cloud and DevOps**
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-
-**Database Nodes & Frameworks**
-<br/>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
 ---
 
-## 📊 Analytics Feed
+## Programs and community
+
+- **Dev3Pack** AI Engineering cohort (capstone and submissions)
+- **HNG** DevOps and backend internship tasks
+- **Women in Blockchain Africa**: mentorship track ([wiba-mentorship-track](https://github.com/mhiskall282/wiba-mentorship-track))
+- **Talent Protocol** Stacks weekly challenges
+- **UEW** projects: [uew-innovation-hub](https://github.com/mhiskall282/uew-innovation-hub), [digital-library-system-uewabs](https://github.com/mhiskall282/digital-library-system-uewabs)
+- **Cyfrin Updraft** Foundry course and [speedrun-ethereum-challenge](https://github.com/mhiskall282/speedrun-ethereum-challenge)
+
+---
+
+## GitHub stats
 
 <div align="center">
 
-<!-- Ghana Flag Themed Statistics: Red title, Gold icons, Green details, black bg -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mhiskall282&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=D21034&icon_color=FCD116&text_color=ffffff" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhiskall282&layout=compact&langs_count=7&hide_border=true&bg_color=000000&title_color=D21034&text_color=ffffff" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=mhiskall282&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=FCD116&icon_color=D21034&text_color=c9d1d9" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhiskall282&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=FCD116&text_color=c9d1d9" alt="Top languages" />
 
-<br/>
+<img src="https://streak-stats.demolab.com/?user=mhiskall282&hide_border=true&background=0d1117&stroke=D21034&ring=FCD116&fire=006B3F&currStreakLabel=FCD116&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" alt="Streak" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mhiskall282&hide_border=true&background=000000&stroke=D21034&ring=FCD116&fire=006B3F&currStreakLabel=ffffff&currStreakNum=FCD116&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mhiskall282&bg_color=000000&color=FCD116&line=006B3F&point=D21034&area=true&hide_border=true" alt="Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mhiskall282&bg_color=0d1117&color=FCD116&line=006B3F&point=D21034&area=true&hide_border=true" alt="Contribution activity graph" />
 
 </div>
 
 ---
 
-## 📡 Transmission Channels
+## Let's build together
 
 <div align="center">
 
-Open for **collaborations on DeFi, smart contract secure systems, and cloud deployments**.  
-Initiate protocol connection:
-
-<br/>
+I'm open to collaborations on **smart contract security, cloud deployments and community-driven products**.
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-D21034?style=for-the-badge)](https://johnokyere.xyz)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-006B3F?style=for-the-badge)](https://linkedin.com/in/johnokyere)
 [![Email](https://img.shields.io/badge/EMAIL-FCD116?style=for-the-badge)](mailto:0xmhiskall@gmail.com)
-[![Twitter](https://img.shields.io/badge/TWITTER-000000?style=for-the-badge)](https://twitter.com/0xmhiskall)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge)](https://twitter.com/0xmhiskall)
 
-<br/>
-
-> *"I believe the future of Africa's tech ecosystem lies in **decentralization, education, and open collaboration** — and I'm building for that future."*
+> *"The future of Africa's tech ecosystem lies in decentralization, education, and open collaboration, and I'm building for that future."*
 >
-> — John Okyere 🇬🇭
+> John Okyere 🇬🇭
 
-<br/>
-
-**⭐ STAGING COMPLETED. DROP A STAR TO INITIATE PROTOCOL SYNC. 🚀**
-
-<br/>
-
-<!-- Footer waving banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D21034,50:FCD116,100:006B3F&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D21034,50:FCD116,100:006B3F&height=120&section=footer" alt="" />
 
 </div>
