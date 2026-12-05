@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img" aria-label="John Okyere, Software Engineer, Cloud and CyberOps, Blockchain Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0b3d2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="170" rx="10" fill="url(#bg)"/>
+  <rect x="0" y="158" width="300" height="12" fill="#D21034"/>
+  <rect x="300" y="158" width="300" height="12" fill="#FCD116"/>
+  <rect x="600" y="158" width="300" height="12" fill="#006B3F"/>
+  <text x="450" y="78" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">John Okyere</text>
+  <text x="450" y="116" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#c9d1d9">Software Engineer  ·  Cloud &amp; CyberOps  ·  Blockchain Developer</text>
+</svg>
