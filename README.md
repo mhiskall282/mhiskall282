@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:006B3F&height=170&section=header&text=John%20Okyere&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Cloud%20%26%20CyberOps%20%C2%B7%20Blockchain%20Developer&descAlignY=66&descSize=18&descColor=c9d1d9" alt="John Okyere, Software Engineer, Cloud and CyberOps, Blockchain Developer" />
+<img width="100%" src="assets/header.svg" alt="John Okyere, Software Engineer, Cloud and CyberOps, Blockchain Developer" />
 
 **Accra, Ghana 🇬🇭** · Full-stack platforms, smart contracts and security engineering
 
@@ -172,6 +172,6 @@ I'm open to collaborations on **smart contract security, cloud deployments and c
 >
 > John Okyere 🇬🇭
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D21034,50:FCD116,100:006B3F&height=120&section=footer" alt="" />
+<img width="100%" src="assets/footer.svg" alt="" />
 
 </div>
